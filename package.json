@@ -1,0 +1,14 @@
+{
+  "name": "nodejs-agent-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A simple Node.js HTTP server starter",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
