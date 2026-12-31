@@ -22,5 +22,8 @@ The server listens on port `3000` by default. Set `PORT` to use another port.
 
 - `GET /` serves the personal homepage in `public/`.
 - `GET /health` returns `{"status":"ok"}`.
+- `POST /api/contact` validates and stores contact form messages in `data/messages.jsonl`.
+
+The contact endpoint accepts JSON with `name`, `email`, and `message` fields. It limits each IP address to three submissions per ten minutes and rejects malformed or oversized input. Submitted messages stay local and are excluded from Git.
 
 Replace the sample name, email, introduction, skills, and project details in `public/index.html` with your own information.
